@@ -1,0 +1,21 @@
+# Environment variables
+.env
+
+# Python caching
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Airflow logs and temporary files
+logs/
+airflow.db
+airflow.cfg
+webserver_config.py
+data/processed/
+
+# Docker volumes & local data
+mysql_data/
